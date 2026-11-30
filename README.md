@@ -2,9 +2,9 @@
 
 **AI & Machine Learning Engineer | Computer Science (AI Specialization) Graduate — BUE, Cairo**
 
-I build end-to-end Machine Learning, Deep Learning, Computer Vision, and LLM-based systems using **Python** and **PyTorch** — from leakage-free preprocessing and statistical validation to PEFT fine-tuning, multi-agent orchestration, and explainable AI.
+I build end-to-end Machine Learning, Deep Learning, and LLM-based systems using **Python** and **PyTorch** — from preprocessing and statistical validation to PEFT fine-tuning, multi-agent orchestration, and explainable AI.
 
-- 🔭 **Open to Work:** Full-time AI / ML / GenAI / Computer Vision Engineering roles (On-site, Hybrid, or Remote worldwide)
+- 🔭 **Open to Work:** Full-time AI / ML / GenAI / DL roles (On-site, Hybrid, or Remote worldwide)
 - 📫 **Email:** [mohamedelziney595@gmail.com](mailto:mohamedelziney595@gmail.com)
 - 💼 **LinkedIn:** [linkedin.com/in/mohamed-khaled-elziney](https://www.linkedin.com/in/mohamed-khaled-elziney)
 
