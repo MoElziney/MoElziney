@@ -21,9 +21,9 @@ I build end-to-end Machine Learning, Deep Learning, and LLM-based systems using 
 ### 🚀 Featured Projects
 | Project | Focus | Key Results |
 | :--- | :--- | :--- |
-| **[Dual-Modality ASD Detection](https://github.com/MoElziney/ASD-Dual-Modality-Detection)** *(Graduation Project)* | Computer Vision (DeiT) + EEG (STFT + ResNet) + Grad-CAM | `90.33%` Acc · `90.61%` F1 · `0.9620` AUROC (Image) · `91.12%` F1 (Subject-Wise EEG) |
+| **[Dual-Modality ASD Detection](https://github.com/MoElziney/ASD-Dual-Modality-Detection)** *(Graduation Project)* | (DeiT) + EEG (STFT + ResNet) + Grad-CAM | `90.33%` Acc · `90.61%` F1 · `0.9620` AUROC (Image) · `91.12%` F1 |
 | **[Medical Q&A LLM Fine-Tuning](https://github.com/MoElziney/Medical-QA-Mistral7B-PEFT)** | Mistral 7B + QLoRA & DoRA on ChatDoctor-100k | `0.8517` BERTScore F1 · `0.1177` GLEU (vs `0.8355` Base) |
 | **[NexShop Multi-Agent Recommender](https://github.com/MoElziney/NextShop-Multi-Agent-AI-Recommendation-System)** | Dual-Agent LLM (LangChain + Groq + Llama 3.1) | `4.285 / 5` LLM-as-a-Judge score |
 | **[Image-to-Image Translation Benchmark](https://github.com/MoElziney/Image-to-Image-Translation-Benchmark)** | Pix2Pix vs. ViT-GAN vs. Pix2Pix-Turbo on Edges2shoes | `94.63` FID (Pix2Pix-300) · `0.6988` SSIM (ViT-GAN-150) |
 | **[Stellar Classification (SDSS)](https://github.com/MoElziney/Stellar-Classification-SDSS)** | Multi-class Tabular ML on 100k observations | `97%` Acc · `0.97` Macro F1 (Random Forest) |
-| **[Disease Risk Prediction](https://github.com/MoElziney/Disease-Risk-Prediction-MLflow)** | Tabular ML + MLflow + Post-split SMOTE | Leakage-free imbalance benchmark across 100k records |
+| **[Disease Risk Prediction](https://github.com/MoElziney/Disease-Risk-Prediction-MLflow)** | Tabular ML + MLflow + SMOTE |
