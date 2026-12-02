@@ -2,7 +2,7 @@
 
 **AI & Machine Learning Engineer | Computer Science (AI Specialization) Graduate — BUE, Cairo**
 
-I build end-to-end Machine Learning, Deep Learning, and LLM-based systems using **Python** and **PyTorch** — from preprocessing and statistical validation to PEFT fine-tuning, multi-agent orchestration, and explainable AI.
+I build Machine Learning and Deep Learning projects using **Python** and **PyTorch** — from preprocessing and statistical validation to PEFT fine-tuning, multi-agent orchestration, and explainable AI.
 
 - 🔭 **Open to Work:** Full-time AI / ML / GenAI / DL roles (On-site, Hybrid, or Remote worldwide)
 - 📫 **Email:** [mohamedelziney595@gmail.com](mailto:mohamedelziney595@gmail.com)
@@ -13,7 +13,7 @@ I build end-to-end Machine Learning, Deep Learning, and LLM-based systems using 
 ### 🛠️ Tech Stack
 - **Languages:** Python, SQL
 - **ML & Deep Learning:** PyTorch, Scikit-learn, ViT / DeiT, ResNet, GANs (Pix2Pix, ViT-GAN), Diffusion Models (Pix2Pix-Turbo)
-- **LLMs & GenAI:** Hugging Face, Mistral 7B, Llama 3.1, PEFT (QLoRA, DoRA), LangChain, Multi-Agent Systems, LLM-as-a-Judge
+- **LLMs & GenAI:** Hugging Face, Mistral 7B, Llama 3.1, PEFT (QLoRA, DoRA)
 - **Data, Eval & MLOps:** Pandas, NumPy, Matplotlib, Seaborn, MLflow, Grad-CAM (XAI), BLEU, ROUGE, BERTScore, FID/KID/SSIM
 
 ---
